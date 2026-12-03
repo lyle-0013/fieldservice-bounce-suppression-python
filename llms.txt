@@ -1,0 +1,19 @@
+# fieldservice-bounce-suppression-python
+
+> Python service example for hard bounces, work-order photos, dispatch status, and technician follow-up.
+
+## What this repository proves
+
+User outcome: A typed work-order decision that keeps hard-bounced recipients out of future email and leaves technician follow-up visible.
+Use case: field-service-bounce-handling
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: email.suppression.check, email.suppression.add, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_fieldservice_bounces.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
